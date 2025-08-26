@@ -1,0 +1,55 @@
+[
+  {
+    "ContainingType": "OnlineFoodOrderWebService.Controllers.AdminController",
+    "Method": "addItem",
+    "RelativePath": "api/Admin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "OnlineFoodOrderAdminWebService.Models.Item",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineFoodOrderWebService.Controllers.AdminController",
+    "Method": "updateItem",
+    "RelativePath": "api/Admin/{itemId},{newPrice}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "itemId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "newPrice",
+        "Type": "System.Decimal",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineFoodOrderWebService.Controllers.AdminController",
+    "Method": "deleteOrder",
+    "RelativePath": "api/Admin/{orderId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

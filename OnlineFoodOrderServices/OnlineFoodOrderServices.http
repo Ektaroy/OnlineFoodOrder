@@ -1,0 +1,6 @@
+@OnlineFoodOrderServices_HostAddress = http://localhost:5150
+
+GET {{OnlineFoodOrderServices_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,218 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Microsoft (R) Visual C# Compiler",
+        "version": "4.14.0.0",
+        "fileVersion": "4.14.0-3.25359.3 (6dbcfd2f)",
+        "semanticVersion": "4.14.0",
+        "language": "en-US"
+      },
+      "results": [
+        {
+          "ruleId": "CS8600",
+          "level": "warning",
+          "message": "Converting null literal or possible null value to non-nullable type.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/u435942/Downloads/OnlineFoodOrder%20(2)/OnlineFoodOrder/OnlineFoodOrder/OnlineFoodOrderDataAccessLayerTests/Repository/CustomerRepositoryTests.cs",
+                "region": {
+                  "startLine": 29,
+                  "startColumn": 32,
+                  "endLine": 29,
+                  "endColumn": 36
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "MSTEST0001",
+          "level": "note",
+          "message": "Explicitly enable or disable tests parallelization",
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3415",
+          "level": "warning",
+          "message": "Make sure these 2 arguments are in the correct order: expected value, actual value.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/u435942/Downloads/OnlineFoodOrder%20(2)/OnlineFoodOrder/OnlineFoodOrder/OnlineFoodOrderDataAccessLayerTests/Repository/CustomerRepositoryTests.cs",
+                "region": {
+                  "startLine": 61,
+                  "startColumn": 29,
+                  "endLine": 61,
+                  "endColumn": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3415",
+          "level": "warning",
+          "message": "Make sure these 2 arguments are in the correct order: expected value, actual value.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/u435942/Downloads/OnlineFoodOrder%20(2)/OnlineFoodOrder/OnlineFoodOrder/OnlineFoodOrderDataAccessLayerTests/Repository/CustomerRepositoryTests.cs",
+                "region": {
+                  "startLine": 55,
+                  "startColumn": 32,
+                  "endLine": 55,
+                  "endColumn": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "MSTEST0017",
+          "level": "note",
+          "message": "Assertion arguments should be passed in the correct order. 'actual' and 'expected'/'notExpected' arguments have been swapped.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/u435942/Downloads/OnlineFoodOrder%20(2)/OnlineFoodOrder/OnlineFoodOrder/OnlineFoodOrderDataAccessLayerTests/Repository/CustomerRepositoryTests.cs",
+                "region": {
+                  "startLine": 55,
+                  "startColumn": 13,
+                  "endLine": 55,
+                  "endColumn": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "MSTEST0017",
+          "level": "note",
+          "message": "Assertion arguments should be passed in the correct order. 'actual' and 'expected'/'notExpected' arguments have been swapped.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/u435942/Downloads/OnlineFoodOrder%20(2)/OnlineFoodOrder/OnlineFoodOrder/OnlineFoodOrderDataAccessLayerTests/Repository/CustomerRepositoryTests.cs",
+                "region": {
+                  "startLine": 61,
+                  "startColumn": 13,
+                  "endLine": 61,
+                  "endColumn": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "MSTEST0025",
+          "level": "note",
+          "message": "Use 'Assert.Fail' instead of an always-failing 'Assert.IsNull' assert",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/u435942/Downloads/OnlineFoodOrder%20(2)/OnlineFoodOrder/OnlineFoodOrder/OnlineFoodOrderDataAccessLayerTests/Repository/CustomerRepositoryTests.cs",
+                "region": {
+                  "startLine": 30,
+                  "startColumn": 13,
+                  "endLine": 30,
+                  "endColumn": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        }
+      ],
+      "rules": {
+        "CS8600": {
+          "id": "CS8600",
+          "shortDescription": "Converting null literal or possible null value to non-nullable type.",
+          "defaultLevel": "warning",
+          "helpUri": "https://msdn.microsoft.com/query/roslyn.query?appId=roslyn&k=k(CS8600)",
+          "properties": {
+            "category": "Compiler",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Compiler",
+              "Telemetry"
+            ]
+          }
+        },
+        "MSTEST0001": {
+          "id": "MSTEST0001",
+          "shortDescription": "Explicitly enable or disable tests parallelization",
+          "fullDescription": "By default, MSTest runs tests within the same assembly sequentially, which can lead to severe performance limitations. It is recommended to enable assembly attribute '[Parallelize]' to run tests in parallel, or if the assembly is known to not be parallelizable, to use explicitly the assembly level attribute '[DoNotParallelize]'.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0001",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true,
+            "tags": [
+              "CompilationEnd"
+            ]
+          }
+        },
+        "MSTEST0017": {
+          "id": "MSTEST0017",
+          "shortDescription": "Assertion arguments should be passed in the correct order",
+          "fullDescription": "'Assert.AreEqual', 'Assert.AreNotEqual', 'Assert.AreSame' and 'Assert.AreNotSame' expects the expected value to be passed first and the actual value to be passed as second argument.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0017",
+          "properties": {
+            "category": "Usage",
+            "isEnabledByDefault": true
+          }
+        },
+        "MSTEST0025": {
+          "id": "MSTEST0025",
+          "shortDescription": "Use 'Assert.Fail' instead of an always-failing assert",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/core/testing/mstest-analyzers/mstest0025",
+          "properties": {
+            "category": "Design",
+            "isEnabledByDefault": true
+          }
+        },
+        "S3415": {
+          "id": "S3415",
+          "shortDescription": "Assertion arguments should be passed in the correct order",
+          "fullDescription": "The standard assertions library methods such as AreEqual and AreSame in MSTest and NUnit, or Equal and Same in XUnit, expect the first argument to be the expected value and the second argument to be the actual value.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-3415",
+          "properties": {
+            "category": "Major Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

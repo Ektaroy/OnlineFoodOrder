@@ -1,0 +1,8 @@
+Ä
+–C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderAdminWebServiceTests\Controllers\AdminControllerTests.cs#OnlineFoodOrderAdminWebServiceTestsR
+@OnlineFoodOrderWebService.Controllers.Tests.AdminControllerTestsaddItemTestOneR
+@OnlineFoodOrderWebService.Controllers.Tests.AdminControllerTestsaddItemTestTwoU
+@OnlineFoodOrderWebService.Controllers.Tests.AdminControllerTestsupdateItemTestOneU
+@OnlineFoodOrderWebService.Controllers.Tests.AdminControllerTestsupdateItemTestTwoV
+@OnlineFoodOrderWebService.Controllers.Tests.AdminControllerTestsdeleteOrderTestOneV
+@OnlineFoodOrderWebService.Controllers.Tests.AdminControllerTestsdeleteOrderTestTwo

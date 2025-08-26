@@ -1,0 +1,1 @@
+¥RŽC:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderWebService\OnlineFoodOrderAdminWebService.csproj¢net6.0òCSharp10

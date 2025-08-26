@@ -1,0 +1,13 @@
+﻿C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\Controllers\CustomerController.cs
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\Models\Customer.cs
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\Models\Item.cs
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\Models\Order.cs
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\Program.cs
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\obj\Debug\net8.0\OnlineFoodOrderCustomerWebServices.GlobalUsings.g.cs
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\obj\Debug\net8.0\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\obj\Debug\net8.0\OnlineFoodOrderCustomerWebServices.AssemblyInfo.cs
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\obj\Debug\net8.0\OnlineFoodOrderCustomerWebServices.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\appsettings.Development.json
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\appsettings.json
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\OnlineFoodOrderCustomerWebServices.http
+C:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderCustomerWebServices\Properties\launchSettings.json

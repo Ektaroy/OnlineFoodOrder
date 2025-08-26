@@ -1,0 +1,129 @@
+[
+  {
+    "ContainingType": "OnlineFoodOrderClient.Controllers.AdminClientController",
+    "Method": "AddItem",
+    "RelativePath": "api/AdminClient",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "OnlineFoodOrderClient.Models.Item",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineFoodOrderClient.Controllers.AdminClientController",
+    "Method": "updateItem",
+    "RelativePath": "api/AdminClient/{itemId},{newPrice}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "itemId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "newPrice",
+        "Type": "System.Decimal",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineFoodOrderClient.Controllers.AdminClientController",
+    "Method": "deleteOrder",
+    "RelativePath": "api/AdminClient/{orderId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineFoodOrderClient.Controllers.CustomerClientController",
+    "Method": "GetAllItem",
+    "RelativePath": "api/CustomerClient",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineFoodOrderClient.Controllers.CustomerClientController",
+    "Method": "PlaceOrder",
+    "RelativePath": "api/CustomerClient",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "order",
+        "Type": "OnlineFoodOrderClient.Models.Order",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineFoodOrderClient.Controllers.CustomerClientController",
+    "Method": "UpdateOrder",
+    "RelativePath": "api/CustomerClient",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customer",
+        "Type": "OnlineFoodOrderClient.Models.Customer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineFoodOrderClient.Controllers.CustomerClientController",
+    "Method": "GetItemDetails",
+    "RelativePath": "api/CustomerClient/category/{CategoryName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CategoryName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OnlineFoodOrderClient.Controllers.CustomerClientController",
+    "Method": "GetItemPrice",
+    "RelativePath": "api/CustomerClient/item/{ItemId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ItemId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

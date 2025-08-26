@@ -1,0 +1,6 @@
+projectKey=OnlineOrderFood
+serverUrl=http://localhost:9003
+serverVersion=25.8.0.112029
+dashboardUrl=http://localhost:9003/dashboard?id=OnlineOrderFood
+ceTaskId=e64db6e7-863a-4c8d-ae0f-64f7e8668e56
+ceTaskUrl=http://localhost:9003/api/ce/task?id=e64db6e7-863a-4c8d-ae0f-64f7e8668e56

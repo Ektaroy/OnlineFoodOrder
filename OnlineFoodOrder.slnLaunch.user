@@ -1,0 +1,22 @@
+[
+  {
+    "Name": "Staring All with Client",
+    "Projects": [
+      {
+        "Path": "OnlineFoodOrderWebService\\OnlineFoodOrderAdminWebService.csproj",
+        "Action": "Start",
+        "DebugTarget": "OnlineFoodOrderWebService"
+      },
+      {
+        "Path": "OnlineFoodOrderCustomerWebServices\\OnlineFoodOrderCustomerWebServices.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "OnlineFoodOrderClient\\OnlineFoodOrderClient.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      }
+    ]
+  }
+]

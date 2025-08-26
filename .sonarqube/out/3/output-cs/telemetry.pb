@@ -1,0 +1,1 @@
+òRÅC:\Users\u435942\Downloads\OnlineFoodOrder (2)\OnlineFoodOrder\OnlineFoodOrder\OnlineFoodOrderClient\OnlineFoodOrderClient.csproj¢net8.0ÚCSharp12
